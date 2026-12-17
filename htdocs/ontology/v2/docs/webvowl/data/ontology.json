@@ -1,0 +1,2075 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 1.1.0), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "ja", "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://schema.org", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/ns/prov", "http://www.w3.org/2001/XMLSchema", "http://www.w3.org/ns/sosa", "https://seismic.balog.jp/ontology/jp-earthquake.ttl", "http://www.w3.org/ns/dcat", "http://www.w3.org/2004/02/skos/core" ],
+    "prefixList" : {
+      "owl" : "http://www.w3.org/2002/07/owl#",
+      "dcat" : "http://www.w3.org/ns/dcat#",
+      "dcterms" : "http://purl.org/dc/terms/",
+      "xsd" : "http://www.w3.org/2001/XMLSchema#",
+      "jpe" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#",
+      "prov" : "http://www.w3.org/ns/prov#",
+      "rdfs" : "http://www.w3.org/2000/01/rdf-schema#",
+      "rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "skos" : "http://www.w3.org/2004/02/skos/core#",
+      "sosa" : "http://www.w3.org/ns/sosa/",
+      "xml" : "http://www.w3.org/XML/1998/namespace",
+      "schema" : "http://schema.org/",
+      "foaf" : "http://xmlns.com/foaf/0.1/"
+    },
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#",
+    "version" : "2026-12-17 ESWC2027",
+    "author" : [ "_:genid2147483648" ],
+    "labels" : {
+      "ja" : "地震オントロジー",
+      "en" : "Earthquake Ontology for Seismic Datasets"
+    },
+    "other" : {
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://creativecommons.org/licenses/by/4.0/",
+        "type" : "iri"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "_:genid2147483648",
+        "type" : "label"
+      } ],
+      "modified" : [ {
+        "identifier" : "modified",
+        "language" : "undefined",
+        "value" : "2026-12-17",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "2026-12-17 ESWC2027",
+        "type" : "label"
+      } ],
+      "issued" : [ {
+        "identifier" : "issued",
+        "language" : "undefined",
+        "value" : "2022-10-16",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "23",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "26",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "27",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "31",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "40",
+    "type" : "owl:Class"
+  }, {
+    "id" : "47",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "50",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "56",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "58",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "59",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "60",
+    "type" : "owl:Class"
+  }, {
+    "id" : "61",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "63",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "55",
+    "type" : "owl:Class"
+  }, {
+    "id" : "80",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "85",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "66",
+    "type" : "owl:Class"
+  }, {
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "83",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "46",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "95",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "96",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "97",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "17",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "75",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "76",
+    "type" : "owl:Class"
+  }, {
+    "id" : "136",
+    "type" : "owl:Class"
+  }, {
+    "id" : "123",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "139",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "125",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "116",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "121",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "141",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "127",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "101",
+    "type" : "owl:Class"
+  }, {
+    "id" : "111",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "103",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "70",
+    "type" : "owl:Class"
+  }, {
+    "id" : "49",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#EarthquakeActivityMembership",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "EarthquakeActivityMembership",
+      "ja" : "地震活動所属",
+      "en" : "earthquake activity membership"
+    },
+    "id" : "0",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "5",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2004/02/skos/core#Concept",
+    "baseIri" : "http://www.w3.org/2004/02/skos/core",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Concept"
+    },
+    "individuals" : [ {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#Unclassified",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "Unclassified"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#Aftershock",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "Aftershock"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#DistantEarthquakeTsunamiType",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "DistantEarthquakeTsunamiType"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#SwarmEarthquakeType",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "SwarmEarthquakeType"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#SingleEarthquakeType",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "SingleEarthquakeType"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#Rejected",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "ja",
+          "value" : "棄却",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Rejected"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#MainShock",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "MainShock"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#SwarmMember",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "SwarmMember"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#UncertainActivityType",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "UncertainActivityType"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#SeriesActivityType",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "SeriesActivityType"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#Foreshock",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "Foreshock"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#Confirmed",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "ja",
+          "value" : "確認済み",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Confirmed"
+      }
+    }, {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#Candidate",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "ja",
+          "value" : "候補",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Candidate"
+      }
+    } ],
+    "attributes" : [ "external" ],
+    "id" : "6"
+  }, {
+    "iri" : "http://www.w3.org/ns/prov#Entity",
+    "baseIri" : "http://www.w3.org/ns/prov",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Entity"
+    },
+    "subClasses" : [ "0", "9" ],
+    "attributes" : [ "external" ],
+    "id" : "1"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "10",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.w3.org/ns/sosa/Observation",
+    "baseIri" : "http://www.w3.org/ns/sosa",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Observation"
+    },
+    "subClasses" : [ "12", "13", "14" ],
+    "attributes" : [ "external" ],
+    "id" : "11"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "15",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "22",
+    "label" : {
+      "IRI-based" : "nonNegativeInteger"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "23",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "26",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "27",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "31",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#DatasetSnapshot",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DatasetSnapshot",
+      "ja" : "データセット・スナップショット",
+      "en" : "dataset snapshot"
+    },
+    "comment" : {
+      "ja" : "外部機関のデータセットを特定の取得時点でRDFへ変換した、不変の版。各版は独立した名前付きグラフとして管理する。",
+      "en" : "An immutable RDF rendition of an external dataset as retrieved at a specific time. Each rendition is managed as a separate named graph."
+    },
+    "id" : "9",
+    "superClasses" : [ "1", "32" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "4",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "19",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "33",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#DisasterCase",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DisasterCase",
+      "ja" : "災害事例",
+      "en" : "disaster case"
+    },
+    "id" : "40",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "47",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#seismicMotion",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "seismicMotion",
+      "ja" : "地震動",
+      "en" : "seismic motion"
+    },
+    "id" : "13",
+    "superClasses" : [ "11" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "43",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "50",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "53",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "56",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "58",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "59",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/ns/prov#Agent",
+    "baseIri" : "http://www.w3.org/ns/prov",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Agent"
+    },
+    "attributes" : [ "external" ],
+    "id" : "60"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "61",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "62",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "63",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#epicenter",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "epicenter",
+      "ja" : "震央",
+      "en" : "epicenter"
+    },
+    "id" : "65",
+    "superClasses" : [ "66", "70" ]
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#EarthquakeActivity",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "EarthquakeActivity",
+      "ja" : "地震活動",
+      "en" : "earthquake activity"
+    },
+    "subClasses" : [ "76" ],
+    "id" : "55",
+    "superClasses" : [ "75" ]
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "80",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "85",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#StrongMotionRecord",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "StrongMotionRecord",
+      "ja" : "強震記録",
+      "en" : "strong-motion record"
+    },
+    "comment" : {
+      "ja" : "観測点で得られた強震波形またはそこから算出した主要指標を表す。"
+    },
+    "id" : "12",
+    "superClasses" : [ "11" ]
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "86",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://schema.org/Place",
+    "baseIri" : "http://schema.org",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Place"
+    },
+    "subClasses" : [ "29", "65" ],
+    "attributes" : [ "external" ],
+    "id" : "66"
+  }, {
+    "iri" : "http://schema.org/Event",
+    "baseIri" : "http://schema.org",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Event"
+    },
+    "subClasses" : [ "40", "49" ],
+    "attributes" : [ "external" ],
+    "id" : "41"
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "90",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "83",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "46",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "95",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "96",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "97",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "17",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "25",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://schema.org/EventSeries",
+    "baseIri" : "http://schema.org",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "EventSeries"
+    },
+    "subClasses" : [ "55" ],
+    "attributes" : [ "external" ],
+    "id" : "75"
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "21",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#observer",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "annotations" : {
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "observation station",
+        "type" : "label"
+      }, {
+        "identifier" : "prefLabel",
+        "language" : "ja",
+        "value" : "観測点",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "observer",
+      "ja" : "観測点",
+      "en" : "observation station"
+    },
+    "comment" : {
+      "ja" : "住所が提供される場合はschema:addressとIMI共通語彙基盤（ic:住所、ic:都道府県、ic:都道府県コード、ic:市区町村、ic:市区町村コード）を併用する。"
+    },
+    "id" : "3",
+    "superClasses" : [ "101" ]
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#hypocenter",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "hypocenter",
+      "ja" : "震源",
+      "en" : "hypocenter"
+    },
+    "id" : "29",
+    "superClasses" : [ "66", "70" ]
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#observedWave",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "observedWave",
+      "ja" : "観測波形",
+      "en" : "observed wave"
+    },
+    "id" : "14",
+    "superClasses" : [ "11" ]
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#NamedEarthquakeActivity",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NamedEarthquakeActivity",
+      "ja" : "命名地震活動",
+      "en" : "named earthquake activity"
+    },
+    "id" : "76",
+    "superClasses" : [ "55" ]
+  }, {
+    "iri" : "http://www.w3.org/ns/sosa/ObservableProperty",
+    "baseIri" : "http://www.w3.org/ns/sosa",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ObservableProperty"
+    },
+    "individuals" : [ {
+      "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#shindo",
+      "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+      "labels" : {
+        "IRI-based" : "shindo",
+        "ja" : "震度",
+        "en" : "JMA seismic intensity"
+      }
+    } ],
+    "attributes" : [ "external" ],
+    "id" : "136"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#hexBinary",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "123",
+    "label" : {
+      "IRI-based" : "hexBinary"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "139",
+    "label" : {
+      "IRI-based" : "nonNegativeInteger"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "125",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "116",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "35",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "121",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "141",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "baseIri" : "http://www.w3.org/2000/01/rdf-schema",
+    "id" : "127",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/ns/sosa/Sensor",
+    "baseIri" : "http://www.w3.org/ns/sosa",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Sensor"
+    },
+    "subClasses" : [ "3" ],
+    "attributes" : [ "external" ],
+    "id" : "101"
+  }, {
+    "instances" : 0,
+    "union" : [ "12", "14" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "111"
+  }, {
+    "instances" : 0,
+    "union" : [ "12", "14", "49" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "103"
+  }, {
+    "iri" : "http://www.w3.org/ns/sosa/FeatureOfInterest",
+    "baseIri" : "http://www.w3.org/ns/sosa",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "FeatureOfInterest"
+    },
+    "subClasses" : [ "29", "49", "65" ],
+    "attributes" : [ "external" ],
+    "id" : "70"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#earthquake",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "earthquake",
+      "ja" : "地震現象",
+      "en" : "earthquake"
+    },
+    "id" : "49",
+    "superClasses" : [ "41", "70" ]
+  }, {
+    "iri" : "http://www.w3.org/ns/dcat#Dataset",
+    "baseIri" : "http://www.w3.org/ns/dcat",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Dataset"
+    },
+    "subClasses" : [ "9" ],
+    "attributes" : [ "external" ],
+    "id" : "32"
+  } ],
+  "property" : [ {
+    "id" : "2",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "7",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "16",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "18",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "20",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "24",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "28",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "34",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "36",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "38",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "42",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "44",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "45",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "48",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "51",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "54",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "57",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "64",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "68",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "69",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "71",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "52",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "8",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "73",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "74",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "77",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "78",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "79",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "81",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "82",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "87",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "88",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "89",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "92",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "93",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "30",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "94",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "98",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "99",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "91",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "100",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "102",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "72",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "106",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "107",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "108",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "110",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "113",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "115",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "117",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "114",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "119",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "120",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "122",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "124",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "39",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "126",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "128",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "129",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "130",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "131",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "132",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "133",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "134",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "135",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "137",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "138",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "140",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "142",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "118",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "143",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "104",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "37",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "144",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "109",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "145",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "146",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "112",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "147",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "148",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "149",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "150",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "105",
+    "type" : "owl:objectProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#stationIdentifier",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "stationIdentifier",
+      "ja" : "観測点番号",
+      "en" : "station identifier"
+    },
+    "domain" : "3",
+    "comment" : {
+      "ja" : "観測機関または観測網が定めた観測点の識別子。"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "2"
+  }, {
+    "iri" : "http://schema.org/subEvent",
+    "baseIri" : "http://schema.org",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "subEvent"
+    },
+    "domain" : "5",
+    "subproperty" : [ "8" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "7"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#catalogVersion",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "17",
+    "label" : {
+      "IRI-based" : "catalogVersion"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype" ],
+    "id" : "16"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#peakGroundVelocityEW",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "peakGroundVelocityEW",
+      "ja" : "東西成分最大速度"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "18"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#threshold",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "21",
+    "label" : {
+      "IRI-based" : "threshold"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype" ],
+    "id" : "20"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#spatialWindow",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "spatialWindow"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype" ],
+    "id" : "24"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#determinedWith",
+    "equivalent" : [ "30" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "14",
+    "label" : {
+      "IRI-based" : "determinedWith",
+      "ja" : "震源決定に利用した波形"
+    },
+    "domain" : "29",
+    "comment" : {
+      "ja" : "出典が震源決定への利用を明示した波形を指す。発表段階や観測記録の所属だけから利用を推定しない。"
+    },
+    "attributes" : [ "object" ],
+    "id" : "28"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#spectrumIntensity",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "35",
+    "label" : {
+      "IRI-based" : "spectrumIntensity",
+      "ja" : "SI値"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "34"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#observedStationNum",
+    "equivalent" : [ "37" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "22",
+    "label" : {
+      "IRI-based" : "observedStationNum",
+      "ja" : "観測点数",
+      "en" : "number of observation stations"
+    },
+    "domain" : "29",
+    "comment" : {
+      "ja" : "震度1以上を観測した観測点の数。"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "36"
+  }, {
+    "iri" : "http://www.w3.org/ns/prov#wasRevisionOf",
+    "baseIri" : "http://www.w3.org/ns/prov",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "wasRevisionOf"
+    },
+    "domain" : "5",
+    "subproperty" : [ "39" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "38"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#peakGroundVelocityNS",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "43",
+    "label" : {
+      "IRI-based" : "peakGroundVelocityNS",
+      "ja" : "南北成分最大速度"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "42"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#membershipRole",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "membershipRole"
+    },
+    "domain" : "0",
+    "attributes" : [ "object" ],
+    "id" : "44"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#determinatedWay",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "46",
+    "label" : {
+      "IRI-based" : "determinatedWay"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype", "deprecated" ],
+    "id" : "45"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#memberEarthquake",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "memberEarthquake"
+    },
+    "domain" : "0",
+    "attributes" : [ "object" ],
+    "id" : "48"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#preShock",
+    "equivalent" : [ "52" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "preShock",
+      "ja" : "前震（旧語彙）"
+    },
+    "domain" : "5",
+    "attributes" : [ "deprecated", "object" ],
+    "id" : "51"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#representativeEarthquake",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "representativeEarthquake"
+    },
+    "domain" : "55",
+    "attributes" : [ "object" ],
+    "id" : "54"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#fileBaseName",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "47",
+    "label" : {
+      "IRI-based" : "fileBaseName",
+      "ja" : "波形ファイルベース名"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "57"
+  }, {
+    "range" : "66",
+    "domain" : "65",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "64"
+  }, {
+    "range" : "41",
+    "domain" : "49",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "67"
+  }, {
+    "range" : "41",
+    "domain" : "40",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "68"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#magnitude",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "50",
+    "label" : {
+      "IRI-based" : "magnitude",
+      "ja" : "マグニチュード",
+      "en" : "magnitude"
+    },
+    "domain" : "29",
+    "attributes" : [ "datatype" ],
+    "id" : "69"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#originTime",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "26",
+    "label" : {
+      "IRI-based" : "originTime",
+      "ja" : "オリジンタイム",
+      "en" : "origin time"
+    },
+    "domain" : "29",
+    "attributes" : [ "datatype" ],
+    "id" : "71"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#foreShock",
+    "equivalent" : [ "51" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "29",
+    "label" : {
+      "IRI-based" : "foreShock",
+      "ja" : "前震",
+      "en" : "foreshock"
+    },
+    "domain" : "49",
+    "attributes" : [ "object" ],
+    "id" : "52"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#hasMemberEarthquake",
+    "inverse" : "72",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "hasMemberEarthquake"
+    },
+    "superproperty" : [ "7" ],
+    "domain" : "55",
+    "attributes" : [ "object" ],
+    "id" : "8"
+  }, {
+    "range" : "11",
+    "domain" : "14",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "73"
+  }, {
+    "range" : "11",
+    "domain" : "13",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "74"
+  }, {
+    "range" : "66",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "77"
+  }, {
+    "range" : "55",
+    "domain" : "76",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "78"
+  }, {
+    "range" : "1",
+    "domain" : "0",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "79"
+  }, {
+    "range" : "11",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "81"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#ruleVersion",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "83",
+    "label" : {
+      "IRI-based" : "ruleVersion"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype" ],
+    "id" : "82"
+  }, {
+    "range" : "1",
+    "domain" : "9",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "84"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#confidenceScore",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "58",
+    "label" : {
+      "IRI-based" : "confidenceScore"
+    },
+    "domain" : "0",
+    "attributes" : [ "datatype" ],
+    "id" : "87"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#recordIdentifier",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "15",
+    "label" : {
+      "IRI-based" : "recordIdentifier",
+      "ja" : "強震記録ID"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "88"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#seismicIntensity",
+    "equivalent" : [ "91" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "90",
+    "label" : {
+      "IRI-based" : "seismicIntensity",
+      "ja" : "計測震度（旧語彙）"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype", "deprecated" ],
+    "id" : "89"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#membershipStatus",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "membershipStatus"
+    },
+    "domain" : "0",
+    "attributes" : [ "object" ],
+    "id" : "92"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#timeWindow",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "80",
+    "label" : {
+      "IRI-based" : "timeWindow"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype" ],
+    "id" : "93"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#detarminatedWith",
+    "equivalent" : [ "28" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "detarminatedWith"
+    },
+    "domain" : "5",
+    "attributes" : [ "deprecated", "object" ],
+    "id" : "30"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#peakGroundVelocityUD",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "63",
+    "label" : {
+      "IRI-based" : "peakGroundVelocityUD",
+      "ja" : "上下成分最大速度"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "94"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#magnitudeType",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "magnitudeType",
+      "ja" : "マグニチュード種別",
+      "en" : "magnitude type"
+    },
+    "domain" : "29",
+    "attributes" : [ "datatype" ],
+    "id" : "98"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#mainShock",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "29",
+    "label" : {
+      "IRI-based" : "mainShock",
+      "ja" : "本震",
+      "en" : "main shock"
+    },
+    "domain" : "49",
+    "attributes" : [ "functional", "object" ],
+    "id" : "99"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#calcShindo",
+    "equivalent" : [ "89" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "53",
+    "label" : {
+      "IRI-based" : "calcShindo",
+      "ja" : "計測震度",
+      "en" : "instrumental seismic intensity"
+    },
+    "domain" : "14",
+    "attributes" : [ "datatype" ],
+    "id" : "91"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#depth",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "depth",
+      "ja" : "震源の深さ",
+      "en" : "hypocentral depth"
+    },
+    "domain" : "29",
+    "comment" : {
+      "ja" : "基準面から震源までの深さをメートル単位で表す。提供機関が基準面より上の震源を負値で表す場合は原値を保持する。"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "100"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#hasHypocenter",
+    "inverse" : "104",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "29",
+    "label" : {
+      "IRI-based" : "hasHypocenter",
+      "ja" : "震源",
+      "en" : "has hypocenter"
+    },
+    "domain" : "103",
+    "attributes" : [ "object" ],
+    "id" : "102"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#isMemberOfEarthquakeActivity",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "isMemberOfEarthquakeActivity"
+    },
+    "superproperty" : [ "105" ],
+    "domain" : "49",
+    "attributes" : [ "object" ],
+    "id" : "72"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#membershipMethod",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "membershipMethod"
+    },
+    "domain" : "0",
+    "attributes" : [ "object" ],
+    "id" : "106"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#snapshotOf",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "32",
+    "label" : {
+      "IRI-based" : "snapshotOf",
+      "ja" : "スナップショット元データセット",
+      "en" : "snapshot of"
+    },
+    "domain" : "9",
+    "attributes" : [ "object" ],
+    "id" : "107"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#determinationMethod",
+    "equivalent" : [ "45", "109" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "31",
+    "label" : {
+      "IRI-based" : "determinationMethod",
+      "ja" : "震源決定方法",
+      "en" : "hypocenter determination method"
+    },
+    "domain" : "29",
+    "comment" : {
+      "ja" : "震源の決定方法または決定フラグ。震源を決定した機関はjpe:determinedByで表す。"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "108"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#observedBy",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "3",
+    "label" : {
+      "IRI-based" : "observedBy",
+      "ja" : "観測した観測点",
+      "en" : "observed by"
+    },
+    "superproperty" : [ "112" ],
+    "domain" : "111",
+    "attributes" : [ "object" ],
+    "id" : "110"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#detarminatedBy",
+    "equivalent" : [ "114" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "detarminatedBy"
+    },
+    "domain" : "5",
+    "attributes" : [ "deprecated", "object" ],
+    "id" : "113"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#faultDistance",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "116",
+    "label" : {
+      "IRI-based" : "faultDistance",
+      "ja" : "断層最短距離 (km)"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "115"
+  }, {
+    "iri" : "http://schema.org/identifier",
+    "baseIri" : "http://schema.org",
+    "range" : "97",
+    "label" : {
+      "IRI-based" : "identifier"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "117"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#determinedBy",
+    "equivalent" : [ "113" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "60",
+    "label" : {
+      "IRI-based" : "determinedBy",
+      "ja" : "震源決定機関",
+      "en" : "hypocenter determined by"
+    },
+    "superproperty" : [ "118" ],
+    "domain" : "29",
+    "comment" : {
+      "ja" : "震源位置・時刻を決定した機関をURIで示す。決定方法やフラグはjpe:determinationMethodで表す。"
+    },
+    "attributes" : [ "object" ],
+    "id" : "114"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#peakGroundAccelerationNS",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "56",
+    "label" : {
+      "IRI-based" : "peakGroundAccelerationNS",
+      "ja" : "南北成分最大加速度"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "119"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#instrumentalIntensity",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "121",
+    "label" : {
+      "IRI-based" : "instrumentalIntensity",
+      "ja" : "計測震度"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "120"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#sourceChecksum",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "123",
+    "label" : {
+      "IRI-based" : "sourceChecksum",
+      "ja" : "取得元チェックサム",
+      "en" : "source checksum"
+    },
+    "domain" : "9",
+    "comment" : {
+      "ja" : "取得した原本全体のSHA-256チェックサム。"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "122"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#samplingFrequency",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "125",
+    "label" : {
+      "IRI-based" : "samplingFrequency",
+      "ja" : "サンプリング周波数 (Hz)"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "124"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#previousSnapshot",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "9",
+    "label" : {
+      "IRI-based" : "previousSnapshot",
+      "ja" : "直前のスナップショット",
+      "en" : "previous snapshot"
+    },
+    "superproperty" : [ "38" ],
+    "domain" : "9",
+    "attributes" : [ "object" ],
+    "id" : "39"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#shindo",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "127",
+    "label" : {
+      "IRI-based" : "shindo",
+      "ja" : "震度",
+      "en" : "JMA seismic intensity"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype" ],
+    "id" : "126"
+  }, {
+    "range" : "32",
+    "domain" : "9",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "128"
+  }, {
+    "range" : "70",
+    "domain" : "65",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "129"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#afterShock",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "29",
+    "label" : {
+      "IRI-based" : "afterShock",
+      "ja" : "余震",
+      "en" : "aftershock"
+    },
+    "domain" : "49",
+    "attributes" : [ "object" ],
+    "id" : "130"
+  }, {
+    "range" : "101",
+    "domain" : "3",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "131"
+  }, {
+    "range" : "75",
+    "domain" : "55",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "132"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#earthquakeActivity",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "earthquakeActivity"
+    },
+    "domain" : "0",
+    "attributes" : [ "object" ],
+    "id" : "133"
+  }, {
+    "range" : "70",
+    "domain" : "49",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "134"
+  }, {
+    "range" : "70",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "135"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#namedBy",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "60",
+    "label" : {
+      "IRI-based" : "namedBy"
+    },
+    "domain" : "76",
+    "attributes" : [ "object" ],
+    "id" : "137"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#activityType",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "activityType"
+    },
+    "domain" : "55",
+    "attributes" : [ "object" ],
+    "id" : "138"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#hypocenterKinds",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "62",
+    "label" : {
+      "IRI-based" : "hypocenterKinds",
+      "ja" : "震源レコード種別",
+      "en" : "hypocenter record type"
+    },
+    "domain" : "29",
+    "attributes" : [ "datatype" ],
+    "id" : "140"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#peakGroundAccelerationEW",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "141",
+    "label" : {
+      "IRI-based" : "peakGroundAccelerationEW",
+      "ja" : "東西成分最大加速度"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "142"
+  }, {
+    "iri" : "http://www.w3.org/ns/prov#wasAttributedTo",
+    "baseIri" : "http://www.w3.org/ns/prov",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "wasAttributedTo"
+    },
+    "domain" : "5",
+    "subproperty" : [ "114" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "118"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#hasMembership",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "0",
+    "label" : {
+      "IRI-based" : "hasMembership"
+    },
+    "domain" : "55",
+    "attributes" : [ "object" ],
+    "id" : "143"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#isHypocenterOf",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "96",
+    "label" : {
+      "IRI-based" : "isHypocenterOf",
+      "ja" : "震源とする地震・観測",
+      "en" : "is hypocenter of"
+    },
+    "domain" : "29",
+    "attributes" : [ "object" ],
+    "id" : "104"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#observedStaionNum",
+    "equivalent" : [ "36" ],
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "95",
+    "label" : {
+      "IRI-based" : "observedStaionNum",
+      "ja" : "観測点数（旧綴り）"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype", "deprecated" ],
+    "id" : "37"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#sampleCount",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "139",
+    "label" : {
+      "IRI-based" : "sampleCount",
+      "ja" : "サンプル数"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "144"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#detarminatedWay",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "86",
+    "label" : {
+      "IRI-based" : "detarminatedWay",
+      "ja" : "震源決定方法（旧綴り）"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype", "deprecated" ],
+    "id" : "109"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#catalog",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "23",
+    "label" : {
+      "IRI-based" : "catalog",
+      "ja" : "カタログ",
+      "en" : "catalog"
+    },
+    "domain" : "29",
+    "comment" : {
+      "ja" : "震源情報を提供した地震カタログまたは機関。"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "145"
+  }, {
+    "iri" : "http://schema.org/value",
+    "baseIri" : "http://schema.org",
+    "range" : "85",
+    "label" : {
+      "IRI-based" : "value"
+    },
+    "domain" : "5",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "146"
+  }, {
+    "iri" : "http://www.w3.org/ns/sosa/madeBySensor",
+    "baseIri" : "http://www.w3.org/ns/sosa",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "madeBySensor"
+    },
+    "domain" : "5",
+    "subproperty" : [ "110" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "112"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#withTravelTimeTable",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "59",
+    "label" : {
+      "IRI-based" : "withTravelTimeTable",
+      "ja" : "使用走時表",
+      "en" : "travel-time table used"
+    },
+    "domain" : "29",
+    "attributes" : [ "datatype" ],
+    "id" : "147"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#peakGroundAccelerationUD",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "61",
+    "label" : {
+      "IRI-based" : "peakGroundAccelerationUD",
+      "ja" : "上下成分最大加速度"
+    },
+    "domain" : "12",
+    "attributes" : [ "datatype" ],
+    "id" : "148"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#causedDisaster",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "causedDisaster"
+    },
+    "domain" : "55",
+    "attributes" : [ "object" ],
+    "id" : "149"
+  }, {
+    "iri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl#estimatedWith",
+    "baseIri" : "https://seismic.balog.jp/ontology/jp-earthquake.ttl",
+    "range" : "14",
+    "label" : {
+      "IRI-based" : "estimatedWith",
+      "ja" : "震源推定に利用した波形"
+    },
+    "domain" : "29",
+    "comment" : {
+      "ja" : "出典が震源推定への利用を明示した波形を指す。発表段階や観測記録の所属だけから利用を推定しない。"
+    },
+    "attributes" : [ "object" ],
+    "id" : "150"
+  }, {
+    "iri" : "http://schema.org/superEvent",
+    "baseIri" : "http://schema.org",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "superEvent"
+    },
+    "domain" : "5",
+    "subproperty" : [ "72" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "105"
+  } ]
+}

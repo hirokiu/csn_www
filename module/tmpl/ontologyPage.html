@@ -14,16 +14,48 @@
         </div>
 
         <?php if ($VALUES['common']['lang'] === 'ja') { ?>
+        <section class="portal-intro">
+            <p class="eyebrow">EARTHQUAKE LOD · ZENODO 2.0 · 2026-12-17</p>
+            <h2>観測記録から地震をたどる</h2>
+            <p class="lead">「震度4を観測した地点」と「どこかで震度4に達した地震について報告された全地点」では、同じ地震の記録を調べても答えが変わります。</p>
+            <p>地震オントロジーは、地下で起きた現象、機関が推定した震源、各地点で観測された揺れを区別します。地震LODはこれらの関係を個々の記録に結びつけ、提供機関の識別子を使って原資料に戻れるようにします。</p>
+            <div class="quick-actions">
+                <a class="primary-action" href="/ontology/v2/docs/index-ja.html">語彙仕様書 · WIDOCO</a>
+                <a class="secondary-action" href="/ontology/v2/docs/webvowl/index.html">WebVOWL</a>
+                <a class="secondary-action" href="/ontology/v2/jp-earthquake.ttl">Turtle · v2</a>
+                <a class="secondary-action" href="https://doi.org/10.5281/zenodo.25324364">Zenodo · v2.0</a>
+                <a class="secondary-action" href="https://github.com/hirokiu/earthquake-ontology/tree/ESWC2027">GitHub</a>
+                <a class="secondary-action" href="#papers">関連論文</a>
+            </div>
+        </section>
         <section>
-            <h2>地震オントロジー</h2>
-            <p>
-                気象庁、FDSN、K-NET/KiK-netなどが公開する地震データを、
-                震源・観測点・観測波形・強震記録という共通の構造で記述するためのオントロジーです。
-            </p>
+            <h2>観測点と震源をどう結ぶか</h2>
+            <p>観測波形 <a href="/ontology/v2/docs/index-ja.html#observedWave"><code>observedWave</code></a> から <a href="/ontology/v2/docs/index-ja.html#observedBy"><code>observedBy</code></a> で観測点へ、 <a href="/ontology/v2/docs/index-ja.html#hasHypocenter"><code>hasHypocenter</code></a> でカタログの震源へたどれます。同じ震源を参照する他の観測記録も逆向きに探せます。</p>
+            <p>この対応だけでは、震源の推定や決定にその波形が使われたかはわかりません。 <a href="/ontology/v2/docs/index-ja.html#estimatedWith"><code>estimatedWith</code></a> / <a href="/ontology/v2/docs/index-ja.html#determinedWith"><code>determinedWith</code></a> の利用には、計算に用いた波形を示す資料が必要です。</p>
+            <div class="code-scroll"><pre>PREFIX jpe: &lt;https://seismic.balog.jp/ontology/jp-earthquake.ttl#&gt;
+SELECT DISTINCT ?record ?station ?origin ?grade WHERE {
+  ?record a jpe:observedWave ;
+          jpe:observedBy ?station ;
+          jpe:hasHypocenter ?origin .
+  OPTIONAL { ?record jpe:shindo ?grade }
+}
+LIMIT 25</pre></div>
+            <p>この例は上の関係を持つグラフから最大25組を返します。震度の記載がない観測記録も残ります。</p>
+        </section>
+        <section>
+            <h2>版と再利用</h2>
+            <p>Zenodo v2はISWC 2026版の27語を含むJEES 2026版の85語のIRIを保持し、綴りを修正した3語を加えた全88語（非推奨7語）を収録しています。 <a href="https://github.com/hirokiu/earthquake-ontology/blob/ESWC2027/config/smoke-queries/13-origin-terms.rq">新旧の語彙を検索するSPARQL</a></p>
+            <p>実験用の19語は独立したモジュールです。評価には改訂前のスナップショットを使用しました。 <a href="https://doi.org/10.5281/zenodo.25314354">評価パッケージ v1</a> · <a href="https://doi.org/10.5281/zenodo.25314353">全バージョン</a></p>
+            <p>ポータルの既存版 · <a href="/ontology/docs/index-ja.html">WIDOCO</a> · <a href="/ontology/jp-earthquake.ttl">Turtle</a> · <a href="https://github.com/hirokiu/earthquake-ontology">GitHub</a></p>
+            <p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> は著者作成の語彙・コード等に適用されます。原資料には各提供機関の利用条件が適用されます。</p>
+        </section>
+        <section id="papers">
+            <h2>関連論文</h2>
             <ul>
-                <li><a href="/ontology/docs/index-ja.html">WIDOCOによるオントロジー仕様書</a></li>
-                <li><a href="/ontology/jp-earthquake.ttl">Turtle形式</a></li>
-                <li><a href="https://github.com/hirokiu/earthquake-ontology">ソースリポジトリ</a></li>
+                <li>JSIK 2026 · <a href="https://doi.org/10.2964/jsik_2026_019">Knowledge Graph Construction for Seismic Data</a></li>
+                <li>JSAI 2026 · <a href="https://doi.org/10.11517/pjsai.JSAI2026.0_2I4OS3501">Structuring and Enhancing Interoperability of Earthquake and Volcano Data Using Linked Open Data Technology</a></li>
+                <li>IJCKG 2023 · <a href="https://ijckg2023.knowledge-graph.jp/pages/proc/paper_17.pdf">Earthquake LOD: Seismic Dataset Construction with Ontology Oriented Design Patterns</a> (PDF)</li>
+                <li>ISWC 2023 · <a href="https://ceur-ws.org/Vol-3632/ISWC2023_paper_475.pdf">Earthquake Ontology and LOD</a> (PDF)</li>
             </ul>
         </section>
         <section>
@@ -60,17 +92,48 @@ LIMIT 100</pre></div>
             <p><a href="/lod/?lang=ja">地震LODデータセット</a></p>
         </section>
         <?php } else { ?>
+        <section class="portal-intro">
+            <p class="eyebrow">EARTHQUAKE LOD · ZENODO 2.0 · 2026-12-17</p>
+            <h2>From station observations to an earthquake</h2>
+            <p class="lead">Which stations recorded intensity 4? Which stations reported on an earthquake for which at least one station recorded intensity 4? The same records can yield different answers.</p>
+            <p>The Earthquake Ontology distinguishes the physical event, estimates of its origin and shaking at individual stations. Earthquake LOD connects the records through these relationships and retains provider identifiers for tracing results to their sources.</p>
+            <div class="quick-actions">
+                <a class="primary-action" href="/ontology/v2/docs/index-en.html">Specification · WIDOCO</a>
+                <a class="secondary-action" href="/ontology/v2/docs/webvowl/index.html">WebVOWL</a>
+                <a class="secondary-action" href="/ontology/v2/jp-earthquake.ttl">Turtle · v2</a>
+                <a class="secondary-action" href="https://doi.org/10.5281/zenodo.25324364">Zenodo · v2.0</a>
+                <a class="secondary-action" href="https://github.com/hirokiu/earthquake-ontology/tree/ESWC2027">GitHub</a>
+                <a class="secondary-action" href="#papers">Papers</a>
+            </div>
+        </section>
         <section>
-            <h2>Earthquake Ontology</h2>
-            <p>
-                This ontology provides common classes and properties for hypocenters,
-                observation stations, observed waves, and strong-motion records published
-                by JMA, FDSN, K-NET/KiK-net, and other seismic observation networks.
-            </p>
+            <h2>How are stations and origins linked?</h2>
+            <p>An observation <a href="/ontology/v2/docs/index-en.html#observedWave"><code>observedWave</code></a> links via <a href="/ontology/v2/docs/index-en.html#observedBy"><code>observedBy</code></a> to a station and via <a href="/ontology/v2/docs/index-en.html#hasHypocenter"><code>hasHypocenter</code></a> to a catalogue origin. Follow the second relation in reverse to find other observations assigned to that origin.</p>
+            <p>A catalogue assignment alone does not establish that a waveform was used to estimate or determine the origin. <a href="/ontology/v2/docs/index-en.html#estimatedWith"><code>estimatedWith</code></a> / <a href="/ontology/v2/docs/index-en.html#determinedWith"><code>determinedWith</code></a> require evidence about the inputs to that calculation.</p>
+            <div class="code-scroll"><pre>PREFIX jpe: &lt;https://seismic.balog.jp/ontology/jp-earthquake.ttl#&gt;
+SELECT DISTINCT ?record ?station ?origin ?grade WHERE {
+  ?record a jpe:observedWave ;
+          jpe:observedBy ?station ;
+          jpe:hasHypocenter ?origin .
+  OPTIONAL { ?record jpe:shindo ?grade }
+}
+LIMIT 25</pre></div>
+            <p>This example returns up to 25 combinations from graphs using these relations. It retains records with no reported grade.</p>
+        </section>
+        <section>
+            <h2>Versions and reuse</h2>
+            <p>Zenodo v2 retains the 85 JEES 2026 IRIs, including the 27 ISWC 2026 IRIs. Three corrected names bring the total to 88, including seven deprecated terms. <a href="https://github.com/hirokiu/earthquake-ontology/blob/ESWC2027/config/smoke-queries/13-origin-terms.rq">Query both spellings</a></p>
+            <p>The 19 experimental terms form a separate module. Retrieval was evaluated on archived snapshots. <a href="https://doi.org/10.5281/zenodo.25314354">Evaluation package v1</a> · <a href="https://doi.org/10.5281/zenodo.25314353">All versions</a></p>
+            <p>Portal baseline · <a href="/ontology/docs/index-en.html">WIDOCO</a> · <a href="/ontology/jp-earthquake.ttl">Turtle</a> · <a href="https://github.com/hirokiu/earthquake-ontology">GitHub</a></p>
+            <p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> covers the authors’ original contributions. Source records remain subject to provider terms.</p>
+        </section>
+        <section id="papers">
+            <h2>Selected publications</h2>
             <ul>
-                <li><a href="/ontology/docs/index-en.html">Ontology specification generated by WIDOCO</a></li>
-                <li><a href="/ontology/jp-earthquake.ttl">Turtle serialization</a></li>
-                <li><a href="https://github.com/hirokiu/earthquake-ontology">Source repository</a></li>
+                <li>JSIK 2026 · <a href="https://doi.org/10.2964/jsik_2026_019">Knowledge Graph Construction for Seismic Data</a></li>
+                <li>JSAI 2026 · <a href="https://doi.org/10.11517/pjsai.JSAI2026.0_2I4OS3501">Structuring and Enhancing Interoperability of Earthquake and Volcano Data Using Linked Open Data Technology</a></li>
+                <li>IJCKG 2023 · <a href="https://ijckg2023.knowledge-graph.jp/pages/proc/paper_17.pdf">Earthquake LOD: Seismic Dataset Construction with Ontology Oriented Design Patterns</a> (PDF)</li>
+                <li>ISWC 2023 · <a href="https://ceur-ws.org/Vol-3632/ISWC2023_paper_475.pdf">Earthquake Ontology and LOD</a> (PDF)</li>
             </ul>
         </section>
         <section>

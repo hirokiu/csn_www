@@ -44,3 +44,13 @@ python3 -m http.server --directory htdocs 8080
 - SPARQL: `https://seismic.balog.jp/sparql`
 
 WIDOCOのApache向け `-htaccess` は使用しません。URL制御とVirtuosoへのプロキシは本番nginx設定で管理します。
+
+## Zenodo v2.0
+
+公開済みの8月版と区別するため、12月版の仕様書は `htdocs/ontology/v2/docs/` に配置します。名前空間は共通です。入力の `htdocs/ontology/v2/jp-earthquake.ttl` は [Zenodo 2.0](https://doi.org/10.5281/zenodo.25324364) の ontology/jp-earthquake.ttl と同一です。実験用の record.ttl は含めません。
+
+[WIDOCO 1.4.26](https://github.com/dgarijo/Widoco/releases/tag/v1.4.26) の JDK 17 版を用意し、リポジトリ直下で次を実行します。
+
+    WIDOCO_JAR=/path/to/widoco-1.4.26-jar-with-dependencies_JDK-17.jar sh scripts/build-ontology-v2.sh
+
+生成処理はJARのSHA-256を検証し、一時コピーで英語UIラベルを日本語版の代替として使います。日英の定義をHTMLに埋め込みます。WebVOWL用の data/ontology.json も必要です。案内ページは module/tmpl/ontologyPage.html です。

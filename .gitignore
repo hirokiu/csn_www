@@ -40,3 +40,7 @@ htdocs/data/
 
 # WIDOCO may leave temporary files while regenerating documentation.
 htdocs/ontology/docs.tmp/
+
+# WebVOWL model for the versioned ontology
+!htdocs/ontology/v2/docs/webvowl/data/
+!htdocs/ontology/v2/docs/webvowl/data/ontology.json
